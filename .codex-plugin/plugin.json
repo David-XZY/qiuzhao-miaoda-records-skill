@@ -1,0 +1,26 @@
+{
+  "name": "qiuzhao-miaoda-records-skill",
+  "version": "0.2.0",
+  "description": "Codex skill for sending recruitment evidence to the current user's Qiuzhao Miaoda pending inbox",
+  "author": {
+    "name": "David-XZY",
+    "url": "https://github.com/David-XZY"
+  },
+  "homepage": "https://github.com/David-XZY/qiuzhao-miaoda-records-skill",
+  "repository": "https://github.com/David-XZY/qiuzhao-miaoda-records-skill",
+  "license": "MIT",
+  "keywords": ["codex", "miaoda", "recruitment", "pending-inbox"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "秋招工作台自动录入",
+    "shortDescription": "把招聘链接和信息安全写入当前用户的待确认收件箱",
+    "longDescription": "解析用户提供的 JD、截图、邮件或招聘信息，通过已经部署的个人连接器查询本人候选投递，并幂等写入本人待确认收件箱。",
+    "developerName": "David-XZY",
+    "category": "Productivity",
+    "capabilities": ["PersonalPendingInbox"],
+    "defaultPrompt": [
+      "分析这份 JD；如果我明确要求记录，就写入我的秋招工作台待确认收件箱。",
+      "把我提供的招聘通知规范化，并通过个人连接器幂等记录到我的待确认收件箱。"
+    ]
+  }
+}

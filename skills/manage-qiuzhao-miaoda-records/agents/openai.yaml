@@ -1,0 +1,6 @@
+interface:
+  display_name: "秋招工作台自动录入"
+  short_description: "通过个人连接器把招聘链接和信息安全写入本人待确认收件箱"
+  default_prompt: "使用 $manage-qiuzhao-miaoda-records 解析我提供的 JD、截图或招聘信息；当我明确要求记录时，通过个人连接器幂等写入我的待确认收件箱。"
+policy:
+  allow_implicit_invocation: true
